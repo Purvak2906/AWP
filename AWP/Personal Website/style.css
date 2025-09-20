@@ -1,0 +1,167 @@
+/* General Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: "Poppins", sans-serif;
+  background: url("Background\ img.png") no-repeat center center/cover;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 15px 40px; background: rgba(255,255,255,0.9);
+  position: sticky; top: 0; z-index: 100;
+}
+.logo { font-weight: bold; font-size: 1.5rem; }
+.nav-links { list-style: none; display: flex; gap: 20px; }
+.nav-links a { text-decoration: none; color: #333; font-weight: 500; }
+.nav-links a.active { color: #c6a98d; }
+.btn-primary {
+  background: #c6a98d; color: #fff; padding: 8px 16px;
+  border-radius: 6px; text-decoration: none;
+}
+
+/* Hero */
+.hero {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 80px 10%; min-height: 80vh;
+}
+.hero-text { max-width: 500px; }
+.hero-text h1 { font-size: 2.8rem; margin-bottom: 15px; }
+.hero-text span { color: #c6a98d; }
+.hero-buttons { margin-top: 20px; }
+.hero-img img { width: 300px; border-radius: 12px; }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background: #c6a98d; color: #fff;
+  padding: 10px 20px; border-radius: 6px;
+  text-decoration: none; margin-right: 10px;
+}
+.btn:hover { background: #a48367; }
+
+/* About */
+.about {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 60px 10%; gap: 40px; background: rgba(255,255,255,0.85);
+  border-radius: 12px; margin: 40px auto; width: 85%;
+}
+.about-text { flex: 1; }
+.about-img img { width: 350px; border-radius: 10px; }
+
+/* Connect */
+.connect { text-align: center; padding: 60px 20px; }
+.social-buttons .btn { margin: 10px; }
+
+/* Footer */
+footer {
+  text-align: center; padding: 20px; margin-top: 40px;
+  background: rgba(255,255,255,0.9);
+}
+/* Page Hero */
+.page-hero {
+  text-align: center;
+  padding: 100px 20px 60px;
+  background: rgba(255,255,255,0.85);
+  border-radius: 12px;
+  margin: 30px auto;
+  width: 85%;
+}
+.page-hero h1 { font-size: 2.5rem; margin-bottom: 10px; color: #333; }
+.page-hero p { font-size: 1.1rem; color: #555; }
+
+/* Skills Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px 10%;
+}
+.skill-card {
+  background: rgba(255,255,255,0.9);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* Portfolio */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 40px 10%;
+}
+.portfolio-card {
+  background: rgba(255,255,255,0.9);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+.portfolio-card img {
+  width: 100%; height: 180px; object-fit: cover;
+  border-radius: 8px; margin-bottom: 15px;
+}
+
+/* Contact Form */
+.contact-form {
+  display: flex; justify-content: center; align-items: center;
+  padding: 60px 20px;
+}
+.contact-form form {
+  width: 400px;
+  background: rgba(255,255,255,0.9);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%; padding: 12px;
+  margin-bottom: 15px; border: 1px solid #ccc;
+  border-radius: 8px; font-size: 1rem;
+}
+.contact-form button {
+  width: 100%;
+}
+/* Hero Section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px 10%;
+  min-height: 80vh;
+  gap: 40px;
+}
+
+/* White Box for Intro */
+.hero-box {
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  max-width: 500px;
+}
+.hero-box h1 {
+  font-size: 2.4rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+.hero-box span {
+  color: #c6a98d; /* accent color */
+}
+.hero-box p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+}
+.hero-buttons {
+  margin-top: 20px;
+}
+
+/* Image */
+.hero-img img {
+  width: 320px;
+  border-radius: 12px;
+}

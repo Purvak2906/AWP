@@ -1,0 +1,22 @@
+<html>
+<head>
+<script>
+function validate(){
+var num=document.myform.num.value; if (isNaN(num)){
+document.getElementById("numloc").innerHTML="Enter Numeric value only";
+return false; }else{
+return true;
+} }
+</script>
+</head>
+<body>
+<form name="myform" action=“valid.html " onsubmit="return validate()" > Number: <input type="text" name="num"><span id="numloc"></span><br/> <input type="submit" value="submit">
+   </form></body></html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8"> <title>Valid User: Javatpoint</title> </head>
+<body>
+<h1>You are valid user</h1> <p>Thanks for visiting our site</p> </body>
+</html>
+     
